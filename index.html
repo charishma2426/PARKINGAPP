@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ParkSpace - Premium Parking</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><path d="M9 17V7h4a3 3 0 0 1 0 6H9"></path></svg>
+                <h1>ParkSpace</h1>
+            </div>
+            <div class="user-profile">
+                <span>Admin</span>
+                <div class="avatar"></div>
+            </div>
+        </header>
+
+        <main>
+            <section class="dashboard">
+                <div class="stat-card total">
+                    <h3>Total Spots</h3>
+                    <p id="total-spots">0</p>
+                </div>
+                <div class="stat-card available">
+                    <h3>Available</h3>
+                    <p id="available-spots">0</p>
+                </div>
+                <div class="stat-card occupied">
+                    <h3>Occupied</h3>
+                    <p id="occupied-spots">0</p>
+                </div>
+            </section>
+
+            <section class="parking-area">
+                <div class="controls">
+                    <h2>Parking Layout</h2>
+                    <div class="legend">
+                        <span class="legend-item"><div class="legend-color available"></div> Available</span>
+                        <span class="legend-item"><div class="legend-color occupied"></div> Occupied</span>
+                        <span class="legend-item"><div class="legend-color selected"></div> Selected</span>
+                    </div>
+                </div>
+                
+                <div class="grid-container" id="parking-grid">
+                    <!-- Parking spots will be generated here -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Booking Modal -->
+    <div class="modal-overlay" id="booking-modal">
+        <div class="modal-content">
+            <h3 id="modal-title">Book Spot</h3>
+            <p id="modal-desc">Are you sure you want to book this spot?</p>
+            <div class="modal-actions">
+                <button class="btn secondary" id="btn-cancel">Cancel</button>
+                <button class="btn primary" id="btn-confirm">Confirm</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
